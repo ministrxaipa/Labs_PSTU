@@ -119,6 +119,7 @@
 |1|лаб 1 калькулятор|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/дислаб1%20.cpp)|
 |2|лаб 2 отношения|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/дислаб2.cpp)|
 |3|лаб 3 минимизация|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/lab3dis.cpp)|
+|4|лаб 4 булевые функции|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/dislab4.cpp)|
 # Программирование в компьютерных системах
 |---|---|---|---|
-|1|лаб 1 калькулятор|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/comsis/lab1.py)|
+|1|лаб 1 отриц/полож|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/comsis/lab1.py)|
