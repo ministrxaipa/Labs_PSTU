@@ -121,4 +121,4 @@
 |3|лаб 3 минимизация|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/lab3dis.cpp)|
 # Программирование в компьютерных системах
 |---|---|---|---|
-|1|лаб 1 калькулятор|готово|[код]()|
+|1|лаб 1 калькулятор|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/comsis/lab1.py)|
