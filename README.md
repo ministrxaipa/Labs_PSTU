@@ -121,5 +121,6 @@
 |3|лаб 3 минимизация|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/lab3dis.cpp)|
 |4|лаб 4 булевые функции|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/dicretca/dislab4.cpp)|
 # Программирование в компьютерных системах
+|п/п|Наименование|Статус|Ссылка на исходный код|
 |---|---|---|---|
 |1|лаб 1 отриц/полож|готово|[код](https://github.com/ministrxaipa/Labs_PSTU/blob/main/sem_3/comsis/lab1.py)|
